@@ -1,0 +1,32 @@
+
+A/B TEST FINAL REPORT
+
+
+EXPERIMENT: Control Campaign vs Treatment Campaign (August 2019)
+DATA: 30 daily aggregated records per group
+
+METHODOLOGY NOTE:
+  Statistical tests were applied to daily conversion rates (n=29/30),
+  not to aggregate click totals. Aggregate totals inflate sample size
+  by orders of magnitude and produce meaningless p-values.
+  A Sample Ratio Mismatch test was conducted before drawing conclusions.
+
+SAMPLE RATIO MISMATCH:
+  SRM p-value = 0.0000 — WARNING: significant imbalance detected.
+  Control received 154,303.0 clicks (85.3%)
+  Treatment received 180,970.0 clicks (100.0%)
+
+RESULTS:
+  Welch t-test p-value : 0.1428 — Not significant
+  Mann-Whitney p-value : 0.3061 — Not significant
+  Bootstrap 95% CI     : (-5.292%, +0.585%)
+  Treatment lift       : -2.2460% (mean daily CR)
+
+COST EFFICIENCY:
+  Control cost per purchase   : $4.41
+  Treatment cost per purchase : $4.92
+
+DECISION: INCONCLUSIVE
+REASON: Treatment shows lower conversion rate than control.
+        Results are not statistically consistent — more data needed.
+        Given the SRM, these results should be interpreted with caution.
